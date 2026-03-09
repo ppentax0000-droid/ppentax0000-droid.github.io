@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой вкусный бублик с музыкой</title>
+</head>
+<body>
+    <h1>тут ес че кот мечтает попукать спокойно</h1>
+    
+    <!-- Картинка с котом -->
+    <img src="kot.jpg" alt="Кот с бубликом" width="500">
+    
+    <p>чилани!</p>
+    
+    <!-- Аудиоплеер с автозапуском и громкостью 50% -->
+    <h2>и послушай тречок</h2>
+    <audio controls autoplay loop id="myAudio">
+        <source src="music.mp3" type="audio/mpeg">
+        <source src="music.ogg" type="audio/ogg">
+        Твой браузер не поддерживает аудио элемент.
+    </audio>
+
+    <!-- Скрипт для установки громкости 50% -->
+    <script>
+        var audio = document.getElementById("myAudio");
+        audio.volume = 0.5; // 0.5 = 50% громкости
+    </script>
+</body>
+</html>
